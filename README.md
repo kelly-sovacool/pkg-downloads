@@ -29,12 +29,12 @@ downloads <- cran_downloads(package = "mikropml",
 write_csv(downloads, here::here('data', 'downloads.csv'))
 tail(downloads)
 #>            date count  package cum_count
-#> 2201 2026-12-02    38 mikropml     35479
-#> 2202 2026-12-03    45 mikropml     35524
-#> 2203 2026-12-04    13 mikropml     35537
-#> 2204 2026-12-05    11 mikropml     35548
-#> 2205 2026-12-06     0 mikropml     35548
-#> 2206 2026-12-07     0 mikropml     35548
+#> 2208 2026-12-09    27 mikropml     35692
+#> 2209 2026-12-10    36 mikropml     35728
+#> 2210 2026-12-11   111 mikropml     35839
+#> 2211 2026-12-12    40 mikropml     35879
+#> 2212 2026-12-13    61 mikropml     35940
+#> 2213 2026-12-14     0 mikropml     35940
 ```
 
 ## Get the badge
